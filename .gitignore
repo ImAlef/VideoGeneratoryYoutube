@@ -1,0 +1,3 @@
+config/youtube_credentials.json
+assets/temp/youtube_token.pickle
+*.pickle
