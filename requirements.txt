@@ -1,0 +1,53 @@
+# Core dependencies
+requests>=2.31.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# AI and NLP
+ollama>=0.1.7
+
+# Text-to-Speech - Install TTS first with its specific requirements
+TTS>=0.20.0
+torch>=2.0.0
+torchaudio>=2.0.0
+soundfile>=0.12.1
+librosa>=0.10.0
+numpy==1.22.0
+
+# Video processing
+moviepy>=1.0.3
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# YouTube API
+google-auth>=2.22.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.97.0
+
+# HTTP requests and APIs
+httpx>=0.24.0
+aiohttp>=3.8.5
+
+# Logging and monitoring
+loguru>=0.7.0
+rich>=13.5.0
+
+# File handling
+pathlib2>=2.3.7
+watchdog>=3.0.0
+
+# Image processing for thumbnails
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.66.0
+click>=8.1.0
+schedule>=1.2.0
+python-dateutil>=2.8.0
+
+# Development and testing
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.0.0

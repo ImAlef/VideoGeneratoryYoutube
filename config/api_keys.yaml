@@ -1,0 +1,32 @@
+# API Keys Configuration
+# IMPORTANT: Keep this file secure and never commit to public repositories
+
+# YouTube Data API v3
+youtube:
+  client_id: "YOUR_YOUTUBE_CLIENT_ID"
+  client_secret: "YOUR_YOUTUBE_CLIENT_SECRET"
+  # OAuth 2.0 credentials file path
+  credentials_file: "config/youtube_credentials.json"
+
+# Pexels API (for stock videos)
+pexels:
+  api_key: "COBpLXITrzkEgbcOSRMkzgqqJbiQuApgmeKIYzfROcZcvcrXxRWhONZq"
+
+# Optional: Pixabay API (backup for stock videos)
+pixabay:
+  api_key: "YOUR_PIXABAY_API_KEY"
+
+# Optional: OpenAI API (if needed as backup for content generation)
+openai:
+  api_key: "YOUR_OPENAI_API_KEY"
+  enabled: false
+
+# Hugging Face (for additional TTS models if needed)
+huggingface:
+  token: "YOUR_HUGGINGFACE_TOKEN"
+  enabled: false
+
+# Security Settings
+security:
+  encrypt_keys: false
+  key_rotation_days: 90

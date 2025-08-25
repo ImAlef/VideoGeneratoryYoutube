@@ -1,0 +1,132 @@
+2025-08-15 20:53:05 | ERROR    | utils.logger:log_error:121 | YouTube API connection test failed | ERROR: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=snippet&mine=true&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2025-08-15 20:59:01 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-15 20:59:01 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: No valid video clips available
+2025-08-15 20:59:02 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-15 20:59:02 | ERROR    | utils.logger:log_error:121 | Failed to create long video | ERROR: No valid video clips available
+2025-08-16 13:15:19 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: hidden | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=hidden&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:15:29 | ERROR    | utils.logger:log_error:121 | Failed to download video: 8710928 | ERROR: HTTPSConnectionPool(host='videos.pexels.com', port=443): Max retries exceeded with url: /video-files/8710928/8710928-hd_720_1280_30fps.mp4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:15:33 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:15:33 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: No valid video clips available
+2025-08-16 13:15:34 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:15:34 | ERROR    | utils.logger:log_error:121 | Failed to create long video | ERROR: No valid video clips available
+2025-08-16 13:19:09 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:24:32 | ERROR    | utils.logger:log_error:121 | Failed to load video clip: pexels_1793520_1d4bbf11.mp4 - Error: 'VideoFileClip' object has no attribute 'resize' | ERROR: 'VideoFileClip' object has no attribute 'resize'
+2025-08-16 13:24:32 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:25:36 | ERROR    | utils.logger:log_error:121 | Failed to load video clip: pexels_1793520_1d4bbf11.mp4 - Error: cannot import name 'resize' from 'moviepy' (C:\Users\My\AppData\Local\Programs\Python\Python39\lib\site-packages\moviepy\__init__.py) | ERROR: cannot import name 'resize' from 'moviepy' (C:\Users\My\AppData\Local\Programs\Python\Python39\lib\site-packages\moviepy\__init__.py)
+2025-08-16 13:25:36 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:30:55 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: sleep | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=sleep&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:30:56 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: brain | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=brain&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:30:57 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: reboot | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=reboot&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:30:57 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:30:57 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: No valid video clips available
+2025-08-16 13:30:57 | ERROR    | utils.logger:log_error:121 | Failed to prepare video clips | ERROR: No valid video clips could be loaded
+2025-08-16 13:30:57 | ERROR    | utils.logger:log_error:121 | Failed to create long video | ERROR: No valid video clips available
+2025-08-16 13:47:13 | ERROR    | utils.logger:log_error:121 | Failed to convert text to speech: Audio file was not created | ERROR: Audio file was not created
+2025-08-16 13:47:13 | ERROR    | utils.logger:log_error:121 | Failed to create audio from script | ERROR: Failed to generate audio
+2025-08-16 13:47:13 | ERROR    | utils.logger:log_error:121 | Failed to convert text to speech: Audio file was not created | ERROR: Audio file was not created
+2025-08-16 13:47:13 | ERROR    | utils.logger:log_error:121 | Failed to create audio from script | ERROR: Failed to generate audio
+2025-08-16 13:47:13 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: coral | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=coral&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:47:14 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: reefs | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=reefs&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:47:15 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: fact | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=fact&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 13:48:25 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: 'assets\audio\test_audio.wav' not found
+2025-08-16 13:49:23 | ERROR    | utils.logger:log_error:121 | Failed to create video composition | ERROR: 'VideoFileClip' object has no attribute 'subclip'
+2025-08-16 13:49:23 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: 'VideoFileClip' object has no attribute 'subclip'
+2025-08-16 13:51:31 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: 'CompositeVideoClip' object has no attribute 'set_audio'
+2025-08-16 13:54:38 | ERROR    | utils.logger:log_error:121 | Failed to call Ollama API | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 13:54:38 | ERROR    | utils.logger:log_error:121 | Failed to generate script for topic: ```python
+# Input: None
+
+# Output:
+video_topic = "You Won't Believe How Much Sugar Is in These 5 Popular Breakfast Cereals"
+
+print(video_topic)
+``` 
+
+The final answer is:
+
+You Won't Believe How Much Sugar Is in These 5 Popular Breakfast Cereals | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 13:54:38 | ERROR    | utils.logger:log_error:121 | Failed to create video pair | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 13:54:38 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:03:06 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: mind | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=mind&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 14:03:07 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: like | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=like&per_page=10&orientation=all&size=medium (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 14:03:14 | ERROR    | utils.logger:log_error:121 | Failed to download video: 4057148 | ERROR: HTTPSConnectionPool(host='videos.pexels.com', port=443): Max retries exceeded with url: /video-files/4057148/4057148-hd_2048_1080_25fps.mp4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 14:03:15 | ERROR    | utils.logger:log_error:121 | Failed to download video: 4052921 | ERROR: HTTPSConnectionPool(host='videos.pexels.com', port=443): Max retries exceeded with url: /video-files/4052921/4052921-hd_1920_1080_25fps.mp4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 14:03:15 | ERROR    | utils.logger:log_error:121 | Failed to download video: 4057156 | ERROR: HTTPSConnectionPool(host='videos.pexels.com', port=443): Max retries exceeded with url: /video-files/4057156/4057156-hd_720_1366_50fps.mp4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 14:03:16 | ERROR    | utils.logger:log_error:121 | Failed to download video: 4880318 | ERROR: HTTPSConnectionPool(host='videos.pexels.com', port=443): Max retries exceeded with url: /video-files/4880318/4880318-hd_1280_720_25fps.mp4 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))
+2025-08-16 14:03:20 | ERROR    | utils.logger:log_error:121 | Failed to create short video | ERROR: 'CompositeVideoClip' object has no attribute 'set_audio'
+2025-08-16 14:03:30 | ERROR    | utils.logger:log_error:121 | Failed to create long video | ERROR: 'CompositeVideoClip' object has no attribute 'set_audio'
+2025-08-16 14:21:55 | ERROR    | utils.logger:log_error:121 | Failed to call Ollama API | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:21:55 | ERROR    | utils.logger:log_error:121 | Failed to generate script for topic: **Travel & Adventure**
+
+"7 Jaw-Dropping Hidden Waterfalls Around the World You Never Knew Existed"
+
+**Technology & Science**
+
+"The Future of Space Tourism: How Private Companies Will Make Space Travel Accessible to Everyone Within 10 Years"
+
+**Health & Wellness**
+
+"The Shocking Truth About Your Body's Natural Detoxification Process (You're Doing it Wrong!)"
+
+**Gaming**
+
+"Top 5 Gaming PC Builds for Assassin's Creed Odyssey and Other CPU-Intensive Games in 2023"
+
+**Food & Drink**
+
+"Exploring the World's Most Expensive Caviar: A Taste, Price, and Story Behind This Luxurious Delicacy"
+
+**Business & Finance**
+
+"The Ultimate Guide to Creating a Million-Dollar Online Business on a $100 Budget"
+
+**Sports & Fitness**
+
+"The 10 Most Challenging Hiking Trails in the US That Will Put Your Body to the Test | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:21:55 | ERROR    | utils.logger:log_error:121 | Failed to create video pair | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:21:55 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:33:56 | ERROR    | utils.logger:log_error:121 | Failed to call Ollama API | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:33:56 | ERROR    | utils.logger:log_error:121 | Failed to generate script for topic: **Topic:**
+
+"The Mysterious World of Dark Matter: What Scientists Really Know (and Don't Know)"
+
+            Note: I've made sure to follow all the requirements and provided a clear and concise topic that is both engaging and informative. | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:33:56 | ERROR    | utils.logger:log_error:121 | Failed to create video pair | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 14:33:56 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-16 16:51:45 | ERROR    | utils.logger:log_error:121 | Failed to extract frame from video: assets\videos\Topic_Unraveling_the_Mystery_o_short_20250816_162910.mp4 | ERROR: name 'log_debug' is not defined
+2025-08-16 16:51:45 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: 'title'
+2025-08-17 15:09:24 | ERROR    | utils.logger:log_error:121 | Failed to add background music | ERROR: 'AudioFileClip' object has no attribute 'volumex'
+2025-08-17 16:39:39 | ERROR    | utils.logger:log_error:121 | YouTube API connection test failed | ERROR: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=snippet&mine=true&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2025-08-17 16:43:57 | ERROR    | utils.logger:log_error:121 | Failed to add background music | ERROR: 'AudioFileClip' object has no attribute 'multiply_volume'
+2025-08-17 16:44:51 | ERROR    | utils.logger:log_error:121 | Failed to extract frame from video: assets\videos\Quick_System_Test_short_20250817_164357.mp4 | ERROR: name 'log_debug' is not defined
+2025-08-17 16:54:44 | ERROR    | utils.logger:log_error:121 | Failed to extract frame from video: assets\videos\All_Fixes_Test_short_20250817_165213.mp4 | ERROR: name 'log_debug' is not defined
+2025-08-17 16:54:45 | ERROR    | utils.logger:log_error:121 | YouTube API connection test failed | ERROR: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=snippet&mine=true&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2025-08-17 17:04:02 | ERROR    | utils.logger:log_error:121 | Failed to convert text to speech: [WinError 123] The filename, directory name, or volume label syntax is incorrect: 'assets\\audio\\The_Dark_Side_of_Self_Care_How_Neglecting_Your_Mindset_Can_Affect_Your_Relationships_and_Success_in_Life_This_title_has_potential_to_be_engaging_as_it_combines_two_popular_topics_self_care_and_psychology_into_one_thought_provoking_question_that_encourages_viewers_to_think_critically_about_their_mindset_By_asking_a_question_the_video_can_pique_the_viewers_curiosity_and_encourage_them_to_watch_to_find_out_more_The_use_of_dark_side_also_implies_something_intriguing_and_perhaps_unsettling_which_could_grab_attention_short_20250817_170402.wav' | ERROR: [WinError 123] The filename, directory name, or volume label syntax is incorrect: 'assets\\audio\\The_Dark_Side_of_Self_Care_How_Neglecting_Your_Mindset_Can_Affect_Your_Relationships_and_Success_in_Life_This_title_has_potential_to_be_engaging_as_it_combines_two_popular_topics_self_care_and_psychology_into_one_thought_provoking_question_that_encourages_viewers_to_think_critically_about_their_mindset_By_asking_a_question_the_video_can_pique_the_viewers_curiosity_and_encourage_them_to_watch_to_find_out_more_The_use_of_dark_side_also_implies_something_intriguing_and_perhaps_unsettling_which_could_grab_attention_short_20250817_170402.wav'
+2025-08-17 17:04:02 | ERROR    | utils.logger:log_error:121 | Failed to create audio from script | ERROR: Failed to generate audio
+2025-08-17 17:04:02 | ERROR    | utils.logger:log_error:121 | Failed to convert text to speech: [WinError 123] The filename, directory name, or volume label syntax is incorrect: 'assets\\audio\\The_Dark_Side_of_Self_Care_How_Neglecting_Your_Mindset_Can_Affect_Your_Relationships_and_Success_in_Life_This_title_has_potential_to_be_engaging_as_it_combines_two_popular_topics_self_care_and_psychology_into_one_thought_provoking_question_that_encourages_viewers_to_think_critically_about_their_mindset_By_asking_a_question_the_video_can_pique_the_viewers_curiosity_and_encourage_them_to_watch_to_find_out_more_The_use_of_dark_side_also_implies_something_intriguing_and_perhaps_unsettling_which_could_grab_attention_long_20250817_170402.wav' | ERROR: [WinError 123] The filename, directory name, or volume label syntax is incorrect: 'assets\\audio\\The_Dark_Side_of_Self_Care_How_Neglecting_Your_Mindset_Can_Affect_Your_Relationships_and_Success_in_Life_This_title_has_potential_to_be_engaging_as_it_combines_two_popular_topics_self_care_and_psychology_into_one_thought_provoking_question_that_encourages_viewers_to_think_critically_about_their_mindset_By_asking_a_question_the_video_can_pique_the_viewers_curiosity_and_encourage_them_to_watch_to_find_out_more_The_use_of_dark_side_also_implies_something_intriguing_and_perhaps_unsettling_which_could_grab_attention_long_20250817_170402.wav'
+2025-08-17 17:04:02 | ERROR    | utils.logger:log_error:121 | Failed to create audio from script | ERROR: Failed to generate audio
+2025-08-17 17:04:05 | ERROR    | utils.logger:log_error:121 | Failed to download long video: 33438476 | ERROR: [Errno 2] No such file or directory: 'assets\\temp\\video_cache\\pexels_long_33438476_9a9bc8da.mp4'
+2025-08-17 17:04:06 | ERROR    | utils.logger:log_error:121 | Failed to download long video: 3209213 | ERROR: [Errno 2] No such file or directory: 'assets\\temp\\video_cache\\pexels_long_3209213_adde5a84.mp4'
+2025-08-17 17:04:07 | ERROR    | utils.logger:log_error:121 | Failed to download long video: 4809137 | ERROR: [Errno 2] No such file or directory: 'assets\\temp\\video_cache\\pexels_long_4809137_a0ac815a.mp4'
+2025-08-17 17:04:08 | ERROR    | utils.logger:log_error:121 | Failed to download long video: 7944931 | ERROR: [Errno 2] No such file or directory: 'assets\\temp\\video_cache\\pexels_long_7944931_715407d2.mp4'
+2025-08-17 17:04:10 | ERROR    | utils.logger:log_error:121 | Failed to download long video: 2406464 | ERROR: [Errno 2] No such file or directory: 'assets\\temp\\video_cache\\pexels_long_2406464_cdd23f46.mp4'
+2025-08-17 18:14:12 | ERROR    | utils.logger:log_error:121 | Failed to extract frame from video: assets\videos\7_Mysterious_Art_Movements_Tha_short_20250817_173126.mp4 | ERROR: name 'log_debug' is not defined
+2025-08-17 18:14:12 | ERROR    | utils.logger:log_error:121 | Failed to extract frame from video: assets\videos\7_Mysterious_Art_Movements_Tha_long_20250817_174724.mp4 | ERROR: name 'log_debug' is not defined
+2025-08-18 08:14:08 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: 'content_generator'
+2025-08-18 08:14:44 | ERROR    | utils.logger:log_error:121 | Failed to print final stats | ERROR: 'youtube_uploader'
+2025-08-18 08:14:48 | ERROR    | utils.logger:log_error:121 | Failed to cleanup | ERROR: 'stock_video_fetcher'
+2025-08-18 08:15:05 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: 'content_generator'
+2025-08-18 08:31:00 | ERROR    | utils.logger:log_error:121 | Failed to extract frame from video: assets\videos\Topic_short_20250818_081948.mp4 | ERROR: name 'log_debug' is not defined
+2025-08-18 08:31:00 | ERROR    | utils.logger:log_error:121 | Failed to create video pair for topic: None | ERROR: 'title'
+2025-08-18 11:59:51 | ERROR    | utils.logger:log_error:123 | Unexpected error during upload: Unable to find the server at youtube.googleapis.com
+2025-08-18 11:59:51 | ERROR    | utils.logger:log_error:121 | Non-retriable error during upload | ERROR: Unable to find the server at youtube.googleapis.com
+2025-08-18 11:59:51 | ERROR    | utils.logger:log_error:123 | Unexpected error during upload: Unable to find the server at youtube.googleapis.com
+2025-08-18 11:59:51 | ERROR    | utils.logger:log_error:121 | Non-retriable error during upload | ERROR: Unable to find the server at youtube.googleapis.com
+2025-08-18 12:13:52 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: vertical mobile reality | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=vertical+mobile+reality&per_page=10&orientation=portrait&size=medium (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001594E79D910>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-18 12:14:04 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: vertical mobile about | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=vertical+mobile+about&per_page=10&orientation=portrait&size=medium (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001594ECB0E50>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-18 12:14:16 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: portrait phone | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=portrait+phone&per_page=10&orientation=portrait&size=medium (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001594ECB7820>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-18 12:14:28 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: horizontal desktop amazing | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=horizontal+desktop+amazing&per_page=10&orientation=landscape&size=medium (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001594ECBE250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-18 12:14:40 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: horizontal desktop channel | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=horizontal+desktop+channel&per_page=10&orientation=landscape&size=medium (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001594ECC29D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-18 12:14:52 | ERROR    | utils.logger:log_error:121 | Failed to search Pexels videos for: landscape wide | ERROR: HTTPSConnectionPool(host='api.pexels.com', port=443): Max retries exceeded with url: /videos/search?query=landscape+wide&per_page=10&orientation=landscape&size=medium (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001594ECBE400>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-18 12:14:54 | ERROR    | utils.logger:log_error:123 | No videos to upload
+2025-08-18 15:57:09 | ERROR    | utils.logger:log_error:121 | Upload failed after 3 retries | ERROR: <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">

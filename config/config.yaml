@@ -1,0 +1,93 @@
+# YouTube Automation Bot Configuration
+
+# Video Settings
+video:
+  short_duration: 60  # seconds
+  long_duration_min: 300  # 5 minutes
+  long_duration_max: 600  # 10 minutes
+  quality: "1080p"
+  format: "mp4"
+  fps: 30
+
+# Resolution Settings
+resolution:
+  short:
+    width: 1080
+    height: 1920  # 9:16 ratio for shorts
+  long:
+    width: 1920
+    height: 1080  # 16:9 ratio for regular videos
+
+# AI Model Settings
+ai_model:
+  name: "llama3-local"
+  base_url: "http://localhost:11434"
+  temperature: 0.7
+  max_tokens: 2000
+
+# TTS Settings
+tts:
+  model: "tts_models/en/ljspeech/tacotron2-DDC"
+  voice_speed: 1.0
+  voice_pitch: 0.0
+  language: "en"
+  accent: "american"
+
+# Stock Video Settings
+stock_videos:
+  source: "pexels"
+  videos_per_topic: 5
+  download_quality: "hd"
+  cache_duration: 7  # days
+
+# Subtitle Settings
+subtitles:
+  enabled: true
+  font_family: "Arial Bold"
+  font_size_short: 48
+  font_size_long: 36
+  font_color: "white"
+  outline_color: "black"
+  outline_width: 2
+  position: "center"
+
+# YouTube Upload Settings
+youtube:
+  privacy_status: "public"  # public, private, unlisted
+  category_id: "22"  # People & Blogs
+  default_language: "en"
+  upload_delay: 30  # seconds between uploads
+
+# Content Generation
+content:
+  topics_variety: true
+  include_trending: true
+  content_style: "engaging"
+  target_audience: "general"
+
+# File Paths
+paths:
+  temp_dir: "assets/temp"
+  videos_dir: "assets/videos" 
+  audio_dir: "assets/audio"
+  thumbnails_dir: "assets/thumbnails"
+  logs_dir: "logs"
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  max_file_size: "10MB"
+  backup_count: 5
+  console_output: true
+
+# Queue Settings
+queue:
+  max_concurrent_jobs: 2
+  retry_attempts: 3
+  retry_delay: 60  # seconds
+
+# Performance Settings
+performance:
+  gpu_acceleration: true
+  cpu_threads: 4
+  memory_limit: "8GB"
